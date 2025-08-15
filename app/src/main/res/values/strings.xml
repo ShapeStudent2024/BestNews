@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Info -->
+    <string name="app_name">BestNews</string>
+    <string name="app_title">BestNews</string>
+    <string name="app_subtitle">Best News Application</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">🏠 Home</string>
+    <string name="nav_settings">⚙️ Settings</string>
+
+    <!-- News Categories -->
+    <string name="category_all">All</string>
+    <string name="category_local">Local</string>
+    <string name="category_greater_china">Greater China</string>
+    <string name="category_world_news">World</string>
+    <string name="category_finance">Finance</string>
+    <string name="category_sport">Sport</string>
+
+    <!-- Weather -->
+    <string name="weather_loading_location">🌍 Getting location...</string>
+    <string name="weather_loading_temp">--°C</string>
+    <string name="weather_loading_desc">🌤️ Loading...</string>
+    <string name="weather_loading_details">Getting weather information... | Tap to refresh</string>
+    <string name="weather_error_title">❌ Weather Service</string>
+    <string name="weather_error_desc">Failed to load</string>
+    <string name="weather_error_details">Tap to retry | %s</string>
+    <string name="weather_location_format">📍 %s, %s</string>
+    <string name="weather_details_format">%s | 💧%s | 🌬️%s %s</string>
+    <string name="weather_updating">Updating weather information...</string>
+    <string name="weather_updated">Weather information updated</string>
+    <string name="weather_failed">Weather fetch failed: %s</string>
+
+    <!-- Weather Units -->
+    <string name="weather_feels_like">Feels like %.0f°C</string>
+    <string name="weather_humidity">%d%%</string>
+    <string name="weather_pressure">%.0f hPa</string>
+    <string name="weather_wind">%.1f m/s</string>
+    <string name="weather_visibility">%.1f km</string>
+
+    <!-- Wind Directions -->
+    <string name="wind_north">N</string>
+    <string name="wind_northeast">NE</string>
+    <string name="wind_east">E</string>
+    <string name="wind_southeast">SE</string>
+    <string name="wind_south">S</string>
+    <string name="wind_southwest">SW</string>
+    <string name="wind_west">W</string>
+    <string name="wind_northwest">NW</string>
+    <string name="wind_none">None</string>
+
+    <!-- News List -->
+    <string name="news_loading">Loading news...</string>
+    <string name="news_updated">News updated (%d articles)</string>
+    <string name="news_no_data">No news data available</string>
+    <string name="news_load_failed">Failed to load news: %s</string>
+    <string name="news_category_count">%s (%d articles)</string>
+
+    <!-- News Detail -->
+    <string name="news_detail_title">News Detail</string>
+    <string name="btn_share">📤 Share</string>
+    <string name="btn_original_link">🔗 View Original</string>
+
+    <!-- AI Summary -->
+    <string name="summary_title">📝 AI Summary</string>
+    <string name="summary_loading">🤖 AI is generating summary...</string>
+    <string name="summary_content_short">📄 Content too short, no summary needed</string>
+    <string name="summary_error">❌ %s</string>
+    <string name="summary_retry">Retry Generate Summary</string>
+    <string name="summary_failed">Failed to generate summary: %s</string>
+
+    <!-- Translation -->
+    <string name="translation_title">🌐 Smart Translation</string>
+    <string name="translation_loading">🌐 Translating...</string>
+    <string name="translation_success">✅ Translation completed</string>
+    <string name="translation_error">❌ %s</string>
+    <string name="translation_failed">Translation failed: %s</string>
+    <string name="btn_translate">🔄 Translate</string>
+    <string name="btn_show_original">Show Original</string>
+    <string name="btn_show_translation">Show Translation</string>
+    <string name="translation_empty">Translation content is empty</string>
+
+    <!-- Text-to-Speech -->
+    <string name="tts_title">🔊 Voice Playback</string>
+    <string name="tts_ready">🔊 Voice playback ready</string>
+    <string name="tts_error">❌ %s</string>
+    <string name="tts_playing">🔊 Playing...</string>
+    <string name="tts_completed">✅ Playback completed</string>
+    <string name="btn_play">▶ Play</string>
+    <string name="btn_pause">⏸ Pause</string>
+    <string name="btn_stop">⏹ Stop</string>
+    <string name="tts_speed">Speed: %.1fx</string>
+    <string name="tts_device_unsupported">Device does not support voice playback</string>
+    <string name="tts_init_failed">Voice playback initialization failed</string>
+    <string name="tts_play_failed">Playback start failed</string>
+    <string name="tts_content_empty">Playback content is empty</string>
+    <string name="tts_unsupported_language">Unsupported language</string>
+
+    <!-- Share -->
+    <string name="share_news_title">📰 %s\n\n</string>
+    <string name="share_ai_summary">🤖 AI Summary:\n%s\n\n</string>
+    <string name="share_translation">🌐 Translation:\n%s\n\n</string>
+    <string name="share_view_full">View full article: %s\n\n</string>
+    <string name="share_from_app">From BestNews App</string>
+    <string name="share_chooser_title">Share News</string>
+
+    <!-- Settings -->
+    <string name="settings_title">⚙️ App Settings</string>
+    <string name="settings_content">Settings page content area\n\nAvailable features:\n• Push notification settings\n• News category preferences\n• Font size adjustment\n• Dark mode toggle\n• Cache management\n• About us\n• Version information</string>
+
+    <!-- API Configuration -->
+    <string name="api_config_title">🤖 AI Service Configuration</string>
+    <string name="api_platform_selection">Select API Platform:</string>
+    <string name="api_platform_google">Google AI Studio (Official)</string>
+    <string name="api_platform_third_party">Third-party API Platform</string>
+    <string name="api_third_party_config">Third-party API Configuration:</string>
+    <string name="api_third_party_note">Note: Third-party API uses Google API compatible format</string>
+    <string name="api_base_url">API Base URL:</string>
+    <string name="api_base_url_hint">e.g., https://api.example.com/</string>
+    <string name="api_key_label">API Key (as x-goog-api-key):</string>
+    <string name="api_key_hint">Enter API key</string>
+    <string name="api_config_status">Configuration Status: Checking...</string>
+    <string name="api_config_valid">Current Platform: %s ✅</string>
+    <string name="api_config_invalid">Current Platform: %s ❌ (Invalid configuration)</string>
+    <string name="api_config_check_settings">Invalid API configuration, please check settings</string>
+
+    <!-- API Configuration Buttons -->
+    <string name="btn_save_config">Save Configuration</string>
+    <string name="btn_test_connection">Test Connection</string>
+    <string name="btn_reset_config">Reset to Default</string>
+    <string name="btn_testing">Testing...</string>
+
+    <!-- API Configuration Messages -->
+    <string name="api_config_saved">Configuration saved successfully</string>
+    <string name="api_config_save_failed">Failed to save configuration: %s</string>
+    <string name="api_config_reset">Configuration reset to default</string>
+    <string name="api_test_success">Connection test successful!</string>
+    <string name="api_test_failed">Connection test failed: %s</string>
+    <string name="api_url_required">Please enter API base URL</string>
+    <string name="api_key_required">Please enter API key</string>
+
+    <!-- Cache Management -->
+    <string name="cache_management_title">🗃️ Cache Management</string>
+    <string name="cache_management_desc">Clearing cache can free up storage space, but will delete saved AI summaries and translation results.</string>
+    <string name="btn_clear_cache">Clear All Cache</string>
+    <string name="cache_cleared_success">Cache cleared successfully!\nSummary cache: %d items\nTranslation cache: %d items</string>
+    <string name="cache_clear_failed">Failed to clear cache: %s</string>
+
+    <!-- App Information -->
+    <string name="app_info_title">ℹ️ App Information</string>
+    <string name="app_version_info">BestNews v1.0.0</string>
+    <string name="btn_about">About BestNews</string>
+    <string name="about_content">BestNews News Application\n\nVersion: 1.0.0\nBuild Date: July 2025\n\nFeatures:\n• Multi-category news browsing\n• AI smart summaries\n• Chinese-English translation\n• Voice playback\n• Real-time weather\n\nTechnical Support:\n• Google AI Studio\n• Third-party API platforms\n• OpenWeatherMap\n\nDevelopment Team: BestNews Team</string>
+
+    <!-- Cache -->
+    <string name="cache_summary_cleared">Summary cache cleared</string>
+    <string name="cache_translation_cleared">Translation cache cleared</string>
+    <string name="cache_all_cleared">All cache cleared</string>
+
+    <!-- Error Messages -->
+    <string name="error_network">Network connection error</string>
+    <string name="error_api_failed">API request failed</string>
+    <string name="error_parse_failed">Data parsing failed</string>
+    <string name="error_content_too_short">Content too short for processing</string>
+    <string name="error_unknown">Unknown error occurred</string>
+    <string name="error_content_short_no_summary">Content too short, no summary needed</string>
+    <string name="error_summary_failed">Failed to generate summary: %s</string>
+    <string name="error_api_response_parse">Unable to parse API response</string>
+
+    <!-- Loading States -->
+    <string name="loading_please_wait">Loading, please wait...</string>
+    <string name="loading_news">Loading news...</string>
+    <string name="loading_weather">Loading weather...</string>
+    <string name="loading_ai_processing">AI processing...</string>
+
+    <!-- Success Messages -->
+    <string name="success_data_updated">Data updated successfully</string>
+    <string name="success_operation_completed">Operation completed</string>
+
+    <!-- Buttons -->
+    <string name="btn_retry">Retry</string>
+    <string name="btn_refresh">Refresh</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_ok">OK</string>
+    <string name="btn_back">Back</string>
+
+    <!-- Time & Date -->
+    <string name="time_now">Now</string>
+    <string name="time_minutes_ago">%d minutes ago</string>
+    <string name="time_hours_ago">%d hours ago</string>
+    <string name="time_days_ago">%d days ago</string>
+
+    <!-- About -->
+    <string name="about_app_version">Version 1.0</string>
+    <string name="about_developer">Developed with ❤️</string>
+    <string name="about_description">BestNews is an AI-powered news application featuring smart summaries, translations, and voice playback.</string>
+
+    <!-- TTS Enhanced Control -->
+    <string name="btn_resume">▶ Resume</string>
+    <string name="tts_paused">⏸ Playback Paused</string>
+    <string name="tts_stopped">⏹ Playback Stopped</string>
+    <string name="tts_state_idle">TTS Idle</string>
+    <string name="tts_state_initializing">Initializing TTS…</string>
+    <string name="tts_state_ready">TTS Ready</string>
+    <string name="tts_state_playing">Playing…</string>
+    <string name="tts_state_paused">Paused</string>
+    <string name="tts_state_stopped">Stopped</string>
+    <string name="tts_state_error">TTS Error</string>
+
+    <!-- TTS Control Messages -->
+    <string name="tts_resume_failed">Failed to resume playback</string>
+    <string name="tts_pause_failed">Failed to pause playback</string>
+    <string name="tts_stop_failed">Failed to stop playback</string>
+    <string name="tts_start_failed">Failed to start playback</string>
+    <string name="tts_audio_focus_failed">Unable to get audio focus</string>
+
+    <!-- TTS Status Messages -->
+    <string name="tts_preparing">Preparing audio…</string>
+    <string name="tts_buffering">Buffering…</string>
+    <string name="tts_interrupted">Playback interrupted</string>
+    <string name="tts_focus_lost">Audio focus lost</string>
+    <string name="tts_focus_regained">Audio focus regained</string>
+</resources>
